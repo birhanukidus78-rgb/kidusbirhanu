@@ -234,3 +234,7 @@ h1{font-size:clamp(3.4rem,6.4vw,6.3rem);line-height:.99;letter-spacing:-.075em;m
 .form-note.is-error{color:#b3392f;font-weight:600}
 :root[data-theme="dark"] .form-note.is-error{color:#ff9d92}
 .form-submit:disabled{opacity:.6;cursor:wait}
+
+/* Dark mode: the contact card stays light, so the send button must be dark to stand out */
+:root[data-theme="dark"] .contact-form .form-submit{background:#1e2522;color:#f0f0e7}
+:root[data-theme="dark"] .contact-form .form-submit:hover{background:#536c43;color:#fff}
