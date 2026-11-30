@@ -307,6 +307,15 @@ h1 {
   box-shadow: 0 22px 60px rgba(36, 43, 35, .13)
 }
 
+.portrait-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.portrait-card:hover,
+.portrait-card:focus-within {
+  transform: rotate(0deg);
+}
+
 .portrait-topline {
   height: 30px;
   display: flex;
