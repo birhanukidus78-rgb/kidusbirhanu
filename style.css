@@ -1,15 +1,3 @@
-/* Kidus Birhanu portfolio — warm editorial visual system */
-:root {
-  --paper: #f5f3ee;
-  --paper-deep: #ebe8df;
-  --ink: #1e2522;
-  --muted: #69716b;
-  --line: #d9d8cf;
-  --accent: #c4f06b;
-  --green: #536c43;
-  --white: #fff;
-  --max: 1160px
-}
 
 * {
   box-sizing: border-box;
